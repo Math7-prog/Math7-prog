@@ -79,9 +79,9 @@
 ### ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-17%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-24%20hrs%2045%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-10%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2019%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -110,23 +110,23 @@ Sunday                   15 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Dart                     10 hrs 37 mins      ██████████████░░░░░░░░░░░   57.95 % 
-Markdown                 5 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   32.29 % 
-Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-Text                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
-YAML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+Dart                     11 hrs 4 mins       ███████████████░░░░░░░░░░   58.97 % 
+Markdown                 5 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   31.51 % 
+Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+Text                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+YAML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 13 mins      ██████████████████████░░░   88.50 % 
-VS Code                  2 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Claude Code              16 hrs 13 mins      ██████████████████████░░░   86.34 % 
+VS Code                  2 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 27 mins (89.8%)
+⏱ AI Coding Time: 16 hrs 27 mins (87.61%)
 
-✍️ 29,120 lines written by AI, 332 lines written by hand (98.87% AI-written)
+✍️ 29,120 lines written by AI, 514 lines written by hand (98.27% AI-written)
 
 🔤 4,166,720 Input Tokens, 1,183,536 Output Tokens
 
@@ -137,10 +137,10 @@ VS Code                  2 hrs 6 mins        ███░░░░░░░░�
 Opus                     29,953 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.87% of written lines came from AI
+🤖 AI-Driven — 98.27% of written lines came from AI
 📄 Detailed Prompter — average 557 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 2.01% of changed lines were hand-edited
+🚀 High AI Trust — 2.7% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -156,7 +156,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 06:40:52 UTC
+ Last Updated on 30/11/2026 07:22:19 UTC
 <!--END_SECTION:waka-->
 
 ---
