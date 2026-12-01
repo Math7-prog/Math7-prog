@@ -79,7 +79,7 @@
 ### ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-24%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-25%20hrs%2013%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2019%20mins-blue?style=flat)
 
@@ -110,37 +110,37 @@ Sunday                   15 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Dart                     11 hrs 4 mins       ███████████████░░░░░░░░░░   58.97 % 
-Markdown                 5 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   31.51 % 
-Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
-Text                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
-YAML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Dart                     15 hrs 42 mins      █████████████████░░░░░░░░   66.54 % 
+Markdown                 5 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   25.30 % 
+Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+Text                     24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+YAML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 13 mins      ██████████████████████░░░   86.34 % 
-VS Code                  2 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
+Claude Code              16 hrs 29 mins      █████████████████░░░░░░░░   69.90 % 
+VS Code                  7 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   30.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 27 mins (87.61%)
+⏱ AI Coding Time: 16 hrs 43 mins (70.91%)
 
-✍️ 29,120 lines written by AI, 514 lines written by hand (98.27% AI-written)
+✍️ 29,665 lines written by AI, 2,184 lines written by hand (93.14% AI-written)
 
-🔤 4,166,720 Input Tokens, 1,183,536 Output Tokens
+🔤 4,248,670 Input Tokens, 1,206,359 Output Tokens
 
-💵 $89.45 Estimated AI Cost This Week
+💵 $91.37 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 33 AI Prompts
+🧠 11 AI Sessions, 34 AI Prompts
 
-Opus                     29,953 lines        █████████████████████████   100.00 % 
+Opus                     31,093 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.27% of written lines came from AI
-📄 Detailed Prompter — average 557 characters per prompt
+🤖 AI-Driven — 93.14% of written lines came from AI
+📄 Detailed Prompter — average 548 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 2.7% of changed lines were hand-edited
+🚀 High AI Trust — 10.81% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -156,7 +156,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 07:22:19 UTC
+ Last Updated on 01/12/2026 15:17:39 UTC
 <!--END_SECTION:waka-->
 
 ---
