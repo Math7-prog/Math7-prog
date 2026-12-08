@@ -110,37 +110,36 @@ Sunday                   15 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Dart                     7 hrs 28 mins       ██████████████████████░░░   88.60 % 
-Python                   53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Dart                     3 hrs 2 mins        ██████████████████░░░░░░░   73.85 % 
+Python                   56 mins             ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
+Markdown                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 23 mins       █████████████████████████   99.51 % 
-Claude Code              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+VS Code                  3 hrs 54 mins       ████████████████████████░   94.61 % 
+Claude Code              13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (0.49%)
+⏱ AI Coding Time: 13 mins (5.39%)
 
-✍️ 272 lines written by AI, 2,668 lines written by hand (9.25% AI-written)
+✍️ 302 lines written by AI, 1,023 lines written by hand (22.79% AI-written)
 
-🔤 67,303 Input Tokens, 7,769 Output Tokens
+🔤 354,359 Input Tokens, 30,049 Output Tokens
 
-💵 $2.45 Estimated AI Cost This Week
+💵 $3.32 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 1 AI Prompts
+🧠 4 AI Sessions, 2 AI Prompts
 
-Opus                     995 lines           █████████████████████████   100.00 % 
+Opus                     574 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 9.25% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 22.79% of written lines came from AI
 📝 Concise Prompter — average 6 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 90.49% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 79.77% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -156,7 +155,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 07:18:53 UTC
+ Last Updated on 08/12/2026 10:30:20 UTC
 <!--END_SECTION:waka-->
 
 ---
