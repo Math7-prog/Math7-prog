@@ -110,36 +110,34 @@ Sunday                   15 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Dart                     3 hrs 2 mins        ██████████████████░░░░░░░   73.85 % 
-Python                   56 mins             ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
-Markdown                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Python                   53 mins             █████████████████████████   99.96 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 54 mins       ████████████████████████░   94.61 % 
-Claude Code              13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+VS Code                  51 mins             ████████████████████████░   95.44 % 
+Claude Code              2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 mins (5.39%)
+⏱ AI Coding Time: 2 mins (4.56%)
 
-✍️ 302 lines written by AI, 1,023 lines written by hand (22.79% AI-written)
+✍️ 272 lines written by AI, 398 lines written by hand (40.6% AI-written)
 
-🔤 354,359 Input Tokens, 30,049 Output Tokens
+🔤 67,303 Input Tokens, 7,769 Output Tokens
 
-💵 $3.32 Estimated AI Cost This Week
+💵 $0.76 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 2 AI Prompts
+🧠 2 AI Sessions, 1 AI Prompts
 
-Opus                     574 lines           █████████████████████████   100.00 % 
+Opus                     544 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 22.79% of written lines came from AI
+⚖️ Balanced with AI — 40.6% of written lines came from AI
 📝 Concise Prompter — average 6 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 79.77% of changed lines were hand-edited
+🚀 High AI Trust — 42.25% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -155,7 +153,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 10:30:20 UTC
+ Last Updated on 09/12/2026 10:38:27 UTC
 <!--END_SECTION:waka-->
 
 ---
