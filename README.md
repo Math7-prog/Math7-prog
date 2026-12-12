@@ -110,34 +110,32 @@ Sunday                   15 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Python                   53 mins             █████████████████████████   99.96 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Python                   2 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  51 mins             ████████████████████████░   95.44 % 
-Claude Code              2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
+Claude Code              2 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (4.56%)
+⏱ AI Coding Time: 2 mins (100.0%)
 
-✍️ 272 lines written by AI, 398 lines written by hand (40.6% AI-written)
+✍️ 272 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 67,303 Input Tokens, 7,769 Output Tokens
+🔤 65,402 Input Tokens, 7,341 Output Tokens
 
-💵 $0.76 Estimated AI Cost This Week
+💵 $0.70 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 1 AI Prompts
+🧠 1 AI Sessions, 0 AI Prompts
 
 Opus                     544 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 40.6% of written lines came from AI
-📝 Concise Prompter — average 6 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 0 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 42.25% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -153,7 +151,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 14:27:46 UTC
+ Last Updated on 12/12/2026 14:18:32 UTC
 <!--END_SECTION:waka-->
 
 ---
