@@ -86,21 +86,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                151 commits         █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
-🌆 Daytime                398 commits         ██████████████░░░░░░░░░░░   55.90 % 
-🌃 Evening                146 commits         █████░░░░░░░░░░░░░░░░░░░░   20.51 % 
-🌙 Night                  17 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
+🌞 Morning                161 commits         ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
+🌆 Daytime                311 commits         ████████████░░░░░░░░░░░░░   48.82 % 
+🌃 Evening                148 commits         ██████░░░░░░░░░░░░░░░░░░░   23.23 % 
+🌙 Night                  17 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
 ```
-📅 **I'm Most Productive on Thursday** 
+📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   114 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
-Tuesday                  25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
-Wednesday                216 commits         ████████░░░░░░░░░░░░░░░░░   30.34 % 
-Thursday                 217 commits         ████████░░░░░░░░░░░░░░░░░   30.48 % 
-Friday                   26 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
-Saturday                 99 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
-Sunday                   15 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+Monday                   114 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
+Tuesday                  25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Wednesday                200 commits         ████████░░░░░░░░░░░░░░░░░   31.40 % 
+Thursday                 145 commits         ██████░░░░░░░░░░░░░░░░░░░   22.76 % 
+Friday                   32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
+Saturday                 106 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
+Sunday                   15 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
 ```
 
 
@@ -110,32 +110,16 @@ Sunday                   15 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Python                   2 mins              █████████████████████████   100.00 % 
+Dart                     22 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              2 mins              █████████████████████████   100.00 % 
+VS Code                  22 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (100.0%)
-
-✍️ 272 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 65,402 Input Tokens, 7,341 Output Tokens
-
-💵 $0.70 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 0 AI Prompts
-
-Opus                     544 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 0 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -151,7 +135,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 14:18:32 UTC
+ Last Updated on 13/12/2026 12:42:20 UTC
 <!--END_SECTION:waka-->
 
 ---
